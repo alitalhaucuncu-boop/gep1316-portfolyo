@@ -1,5 +1,5 @@
 # GEP1316 Kodlama Okuryazarlığı - Ödev 2: İlk Python Programım
-# Öğrenci: Ali Taha Üçüncü
+# Öğrenci: Ali Talha Üçüncü
 
 # Hesaplama için içinde bulunduğumuz yılı sabit bir değişkende saklıyoruz
 mevcut_yil = 2026
