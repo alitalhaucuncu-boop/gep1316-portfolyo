@@ -1,6 +1,6 @@
 # GEP1316 Kodlama Okuryazarlığı - Ödev 3: Python ile Kişisel Hesaplayıcı
 # Konu: İşletme - Brüt Kâr Marjı ve KDV Hesaplayıcı
-# Öğrenci: Ali Taha Üçüncü
+# Öğrenci: Ali Talha Üçüncü
 
 # Başlık bilgisini ekrana yazdırıyoruz
 print("=== İŞLETME KÂR MARJI VE KDV HESAPLAYICI ===")
