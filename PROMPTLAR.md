@@ -16,8 +16,8 @@
 | **Kullanılan YZ aracı/araçları** | Google Gemini |
 | **Kullanma amacı** | Kendi notlarımın Markdown README biçimine dönüştürülmesi, ilk Python programının satır satır yorumlanması, `input()`/`int()` kavramlarının açıklanması ve kendi ekleyeceğim koşul yapısı için ipucu alınması amacıyla kullanılmıştır. |
 | **Kontrol ve sorumluluk** | Yapay zekâ tarafından üretilen içeriği gözden geçirdiğimi, gerekli düzeltmeleri yaptığımı ve teslim ettiğim çalışmanın doğruluğundan ve akademik dürüstlüğünden sorumlu olduğumu beyan ederim. |
-| **Öğrencinin adı-soyadı** | Ali Taha Üçüncü |
-| **Tarih ve İmza** | 22.11.2026 – Ali Taha Üçüncü |
+| **Öğrencinin adı-soyadı** | Ali Talha Üçüncü |
+| **Tarih ve İmza** | 22.11.2026 – Ali Talha Üçüncü |
 
 ## Kaynakça (APA 7)
 * Google. (2026). *Gemini* [Büyük dil modeli]. https://gemini.google.com
