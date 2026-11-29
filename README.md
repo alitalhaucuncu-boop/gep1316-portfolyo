@@ -1,6 +1,6 @@
 # GEP1316 Kodlama Okuryazarlığı Portfolyo Deposu
 
-Merhaba, ben **Ali Taha Üçüncü**. Bahçeşehir Üniversitesi **İşletme (İngilizce)** bölümü 2. sınıf öğrencisiyim. Bu depo, GEP1316 Kodlama Okuryazarlığı dersi boyunca geliştirdiğim çalışmaları ve kodlama öğrenme sürecimi belgelemek amacıyla oluşturulmuştur.
+Merhaba, ben **Ali Talha Üçüncü**. Bahçeşehir Üniversitesi **İşletme (İngilizce)** bölümü 2. sınıf öğrencisiyim. Bu depo, GEP1316 Kodlama Okuryazarlığı dersi boyunca geliştirdiğim çalışmaları ve kodlama öğrenme sürecimi belgelemek amacıyla oluşturulmuştur.
 
 ## İlgi Alanlarım
 - Finansal analiz, sermaye piyasaları ve temel muhasebe süreçleri
