@@ -13,13 +13,18 @@
   <header class="ust-bilgi">
     <div class="kapsayici ust-bar">
       <a class="marka" href="#icerik">ali talha <span class="marka-nokta" aria-hidden="true">·</span> portfolyo</a>
-      <nav aria-label="Ana menü">
-        <ul class="nav-listesi">
-          <li><a href="#hakkimda">Hakkımda</a></li>
-          <li><a href="#calismalar">Çalışmalar</a></li>
-          <li><a href="#iletisim">İletişim</a></li>
-        </ul>
-      </nav>
+      <div class="ust-sag">
+        <nav aria-label="Ana menü">
+          <ul class="nav-listesi">
+            <li><a href="#hakkimda">Hakkımda</a></li>
+            <li><a href="#calismalar">Çalışmalar</a></li>
+            <li><a href="#iletisim">İletişim</a></li>
+          </ul>
+        </nav>
+        <button type="button" id="tema-butonu" class="tema-butonu" aria-pressed="false">
+          Karanlık Mod
+        </button>
+      </div>
     </div>
   </header>
 
@@ -79,25 +84,64 @@
         <div class="bilgi-kutusu">
           <h3>Kullandığım Araçlar ve Yaklaşım</h3>
           <ul class="madde-listesi">
-            <li><strong>Programlama:</strong> Python (fonksiyonlar, veri yapıları), HTML5, CSS3</li>
+            <li><strong>Programlama:</strong> Python (fonksiyonlar, veri yapıları), HTML5, CSS3, JavaScript</li>
             <li><strong>Yapay Zekâ &amp; Editör:</strong> Google Gemini (prototipleme, kod inceleme) ve VS Code</li>
             <li><strong>Sürüm Kontrolü:</strong> Git ve GitHub ile düzenli portfolyo takibi</li>
             <li><strong>Çalışma İlkesi:</strong> Önce problemi sadeleştir, sonra araçla çöz ve test et</li>
           </ul>
         </div>
       </div>
+
+      <aside class="not-kutusu" aria-labelledby="not-baslik">
+        <div class="not-icerik">
+          <span id="not-etiket" class="kart-etiket">Veri Okuryazarlığı</span>
+          <h3 id="not-baslik" class="not-baslik">Strateji ve Veri Notu</h3>
+          <blockquote id="not-metni" class="not-metni">
+            "Korelasyon nedensellik değildir; iyi bir işletme kararı önce verinin bağlamını sorgular."
+          </blockquote>
+        </div>
+        <button type="button" id="yeni-not-butonu" class="buton buton-ikincil">
+          Yeni Not Getir
+        </button>
+      </aside>
     </section>
 
     <section id="calismalar" class="bolum" aria-labelledby="calismalar-baslik">
       <div class="bolum-ust">
         <h2 id="calismalar-baslik">GEP1316 Ders Çalışmaları</h2>
         <p class="bolum-aciklama">
-          Dönem boyunca geliştirdiğim ve GitHub portfolyo depomda paylaştığım seçili çalışmalar:
+          Dönem boyunca geliştirdiğim ve GitHub portfolyo depomda paylaştığım çalışmaları kategoriye göre filtreleyebilirsiniz:
         </p>
       </div>
 
+      <div class="filtre-alani">
+        <div class="filtre-grubu" role="group" aria-label="Çalışma kategorisi filtresi">
+          <button type="button" class="filtre-buton aktif" data-filtre="tumu" aria-pressed="true">Tümü</button>
+          <button type="button" class="filtre-buton" data-filtre="python" aria-pressed="false">Python</button>
+          <button type="button" class="filtre-buton" data-filtre="web" aria-pressed="false">Web / JS</button>
+        </div>
+        <p id="filtre-sayac" class="filtre-sayac" aria-live="polite">4 çalışma gösteriliyor</p>
+      </div>
+
       <div class="proje-kartlari">
-        <article class="proje-karti">
+        <article class="proje-karti" data-kategori="web">
+          <span class="kart-etiket">Ödev 5 &amp; 6 · Web / JS</span>
+          <h3>Etkileşimli Dijital Kartvizit</h3>
+          <p>
+            Anlamsal HTML5, duyarlı CSS3 ve JavaScript ile karanlık mod, kategori filtresi,
+            canlı karakter sayacı ve güvenli form doğrulama içeren kişisel tanıtım sayfası.
+          </p>
+          <a
+            class="kart-baglanti"
+            href="https://github.com/alitalhaucuncu-boop/gep1316-portfolyo/blob/main/script.js"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            script.js dosyasını incele &rarr;
+          </a>
+        </article>
+
+        <article class="proje-karti" data-kategori="python">
           <span class="kart-etiket">Ödev 4 · Python</span>
           <h3>Kafe Sipariş ve Satış Kayıt Defteri</h3>
           <p>
@@ -114,7 +158,7 @@
           </a>
         </article>
 
-        <article class="proje-karti">
+        <article class="proje-karti" data-kategori="python">
           <span class="kart-etiket">Ödev 3 · Python</span>
           <h3>Kâr Marjı ve KDV Hesaplayıcısı</h3>
           <p>
@@ -131,7 +175,7 @@
           </a>
         </article>
 
-        <article class="proje-karti">
+        <article class="proje-karti" data-kategori="python">
           <span class="kart-etiket">Ödev 2 · Python</span>
           <h3>İlk Python Programı ve Doğrulama</h3>
           <p>
@@ -153,11 +197,11 @@
     <section id="iletisim" class="bolum" aria-labelledby="iletisim-baslik">
       <h2 id="iletisim-baslik">İletişim</h2>
       <p>
-        Projeler, ders çalışmaları veya fikir alışverişi için aşağıdaki mesaj formunu kullanabilir ya
-        da GitHub profilim üzerinden çalışmalarımı inceleyebilirsiniz.
+        Projeler, ders çalışmaları veya fikir alışverişi için aşağıdaki formu kullanabilirsiniz.
+        Veri minimizasyonu gereği yalnızca temel iletişim alanları talep edilmektedir.
       </p>
 
-      <form class="iletisim-formu" action="#" method="post">
+      <form id="iletisim-formu" class="iletisim-formu" action="#" method="post" novalidate>
         <div class="form-satir">
           <div class="form-grubu">
             <label for="ad-soyad">Adınız ve Soyadınız</label>
@@ -185,30 +229,32 @@
         </div>
 
         <div class="form-grubu">
-          <label for="konu">Konu</label>
-          <input
-            type="text"
-            id="konu"
-            name="konu"
-            placeholder="Proje fikri, geri bildirim veya soru"
-            required
-          >
-        </div>
-
-        <div class="form-grubu">
-          <label for="mesaj">Mesajınız</label>
+          <div class="etiket-ust">
+            <label for="mesaj">Mesajınız</label>
+            <span id="karakter-sayaci" class="karakter-sayaci" aria-live="polite">0 / 300 karakter</span>
+          </div>
           <textarea
             id="mesaj"
             name="mesaj"
             rows="4"
-            placeholder="Kısa mesajınızı buraya yazabilirsiniz..."
+            maxlength="300"
+            placeholder="Kısa mesajınızı buraya yazabilirsiniz (en az 10 karakter)..."
             required
           ></textarea>
         </div>
 
+        <p class="aydinlatma-metni">
+          <strong>Aydınlatma Metni:</strong> Bu form GEP1316 Ödev 6 kapsamında istemci taraflı
+          doğrulama örneği olarak hazırlanmıştır. Girdiğiniz bilgiler herhangi bir sunucuya
+          gönderilmez ve tarayıcı belleğinde kalıcı olarak saklanmaz; yalnızca anlık doğrulama
+          için işlenir.
+        </p>
+
+        <div id="form-durum" class="form-durum" role="status" aria-live="polite"></div>
+
         <div class="form-alt">
           <button type="submit" class="buton buton-ana">Mesajı Gönder</button>
-          <p class="form-notu">Not: Bu form GEP1316 Ödev 5 kapsamında arayüz iskeleti olarak hazırlanmıştır.</p>
+          <p class="form-notu">Tüm alanlar gönderimden önce JavaScript ile doğrulanır.</p>
         </div>
       </form>
     </section>
@@ -226,5 +272,7 @@
       </a>
     </div>
   </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
